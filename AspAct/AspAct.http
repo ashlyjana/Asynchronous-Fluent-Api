@@ -1,0 +1,6 @@
+@AspAct_HostAddress = http://localhost:5121
+
+GET {{AspAct_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
